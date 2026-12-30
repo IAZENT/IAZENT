@@ -50,12 +50,12 @@
 <!-- PROJECTS:START -->
 | Repo | Description | Lang |
 |:----:|:------------|:----:|
+| [**sqlcraft**](https://github.com/IAZENT/sqlcraft) | Free, client-side SQL formatter, explainer, and dialect converter built with Next.js. | `TypeScript` |
 | [**security-engineering-portfolio**](https://github.com/IAZENT/security-engineering-portfolio) | A practical cybersecurity portfolio featuring penetration testing, security research, technical walkthroughs, projects and professional documentation. | `Python` |
 | [**crawlbot**](https://github.com/IAZENT/crawlbot) |  | `Rust` |
 | [**schooldemo**](https://github.com/IAZENT/schooldemo) |  | `TypeScript` |
 | [**roomexptracker**](https://github.com/IAZENT/roomexptracker) | Room Expense Tracker (Shared-Room Bill Splitter) | `TypeScript` |
 | [**ahrid**](https://github.com/IAZENT/ahrid) | Adaptive Human Risk Intelligence Dashboard | `Python` |
-| [**OrbitCV**](https://github.com/IAZENT/OrbitCV) | Free, AI-tailored, ATS-safe CV and cover letter builder for every country's format | `TypeScript` |
 <!-- PROJECTS:END -->
 
 </div>
